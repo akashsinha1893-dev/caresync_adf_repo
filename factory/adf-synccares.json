@@ -1,0 +1,16 @@
+{
+	"name": "adf-synccares",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "43389a9c-3695-4936-bd73-bc1a3fbc6ac6",
+		"tenantId": "847d5c48-3ee8-4888-bd64-00a571089658"
+	}
+}
